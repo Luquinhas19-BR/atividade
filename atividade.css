@@ -1,0 +1,245 @@
+/*deixei do meu jeito professor*/
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0019a8, #fafafa);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.container {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  width: 95%;
+  max-width: 1100px;
+  padding: 30px 40px;
+  transition: all 0.3s ease;
+}
+
+h1 {
+  text-align: center;
+  color: #0019a8;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+}
+
+form.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+input[type="text"],
+input[type="file"] {
+  flex: 1;
+  min-width: 200px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #0019a8;
+  box-shadow: 0 0 6px rgba(0, 25, 168, 0.4);
+}
+
+button {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+button.primary {
+  background: linear-gradient(to right, #668eea, #00ccff);
+  color: white;
+}
+
+button.primary:hover {
+  background: linear-gradient(to right, #4a7be5, #00aaff);
+}
+
+button.ghost {
+  background: #f2f2f2;
+  color: #333;
+}
+
+button.ghost:hover {
+  background: #e0e0e0;
+}
+
+.feedback {
+  margin-top: 10px;
+  text-align: center;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.feedback.success {
+  color: #00aa33;
+}
+
+.feedback.error {
+  color: #cc0000;
+}
+
+ul.list {
+  list-style: none;
+  margin-top: 25px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+li.item {
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  transition: all 0.3s ease;
+}
+
+li.item:hover {
+  transform: scale(1.01);
+  background: #f0f6ff;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+.thumb {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  background: #f0f4ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-weight: bold;
+  color: #0019a8;
+  font-size: 1.2rem;
+}
+
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+.text {
+  font-weight: bold;
+  color: #0019a8;
+  font-size: 1rem;
+}
+
+.meta {
+  font-size: 0.85rem;
+  color: #555;
+  margin-top: 4px;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+}
+
+.actions button {
+  background: linear-gradient(to right, #668eea, #00ccff);
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+.actions button:hover {
+  background: linear-gradient(to right, #4a7be5, #00aaff);
+}
+
+.actions button.delete {
+  background: linear-gradient(to right, #cc0000, #ff4444);
+}
+
+.actions button.delete:hover {
+  background: linear-gradient(to right, #aa0000, #ff2222);
+}
+
+.actions button.move {
+  background: #e7ebff;
+  color: #0019a8;
+  border: 1px solid #b7c4ff;
+}
+
+.actions button.move:hover {
+  background: #d9e0ff;
+}
+
+.edit-input {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.edit-input:focus {
+  border-color: #0019a8;
+  box-shadow: 0 0 5px rgba(0,25,168,0.4);
+}
+
+.drag-handle {
+  cursor: grab;
+  color: #0019a8;
+  font-weight: bold;
+  font-size: 1.2rem;
+  user-select: none;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 20px;
+  }
+
+  form.row {
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  li.item {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .actions {
+    justify-content: flex-end;
+    flex-wrap: wrap;
+  }
+}

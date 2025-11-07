@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista</title>
+    <link rel="stylesheet" href="atividade.css">
+</head>
+<body>
+    <div class="container">
+    <h1>Lista interativa</h1>
+    <div class="card">
+      <form id="addForm" class="row" onsubmit="return false;">
+        <input id="textInput" type="text" placeholder="Digite pelo menos 5 caracteres" aria-label="texto" />
+        <input id="pngInput" type="file" accept="image/png" aria-label="png" />
+        <button id="addBtn" class="primary">Adicionar</button>
+        <button id="clearBtn" type="button" class="ghost">Limpar</button>
+      </form>
+      <div id="feedback" class="feedback" aria-live="polite"></div>
+      <ul id="list" class="list" aria-label="lista de itens"></ul>
+      <p style="margin-top:12px;color:var(--muted);font-size:13px">
+      </p>
+    </div>
+  </div>
+  <script src="atividade.js"></script>
+</body>
+</html>
